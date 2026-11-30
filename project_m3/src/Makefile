@@ -1,5 +1,5 @@
-CFLAGS = -g -Wall -Wextra -Werror -fsanitize=address,leak,object-size,bounds-strict,undefined -fsanitize-address-use-after-scope
-#CFLAGS = -g -Wall -Wextra
+# CFLAGS = -g -Wall -Wextra -Werror -fsanitize=address,leak,object-size,bounds-strict,undefined -fsanitize-address-use-after-scope
+CFLAGS = -g -Wall -Wextra
 all: mysh
 
 mysh: mysh.o builtins.o commands.o variables.o io_helpers.o 

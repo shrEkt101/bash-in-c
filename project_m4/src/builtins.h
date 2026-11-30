@@ -40,7 +40,7 @@ bn_ptr check_builtin(const char *cmd);
 
 /* BUILTINS and BUILTINS_FN are parallel arrays of length BUILTINS_COUNT
  */
-static const char * const BUILTINS[] = {"echo", "wc", "cat", "cd" "ls"};
+static const char * const BUILTINS[] = {"echo", "wc", "cat", "cd", "ls"};
 static const bn_ptr BUILTINS_FN[] = {bn_echo, word_count, cat, cd, bn_ls, NULL};    // Extra null element for 'non-builtin'
 static const ssize_t BUILTINS_COUNT = sizeof(BUILTINS) / sizeof(char *);
 
