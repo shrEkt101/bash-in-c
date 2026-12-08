@@ -26,4 +26,4 @@ The shell uses whitespace-delimited arguments. Variable expansion works in the `
 
 - [`src/mysh.c`](src/mysh.c) reads commands, handles variable assignments, and dispatches builtins and external commands.
 - [`src/builtins.c`](src/builtins.c) implements the builtins, stores shell variables in a linked list, and uses `fork`, `execvp`, and `waitpid` to run external programs.
-- [`src/io_helpers.c`](src/io_helpers.c) reads bounded input lines and splits commands into arguments.
+- [`src/io_helpers.c`](src/io_helpers.c) reads bounded input lines and splits commands into arguments. 
